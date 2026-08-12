@@ -1,0 +1,127 @@
+{
+  "header": {
+    "editor": "Editor",
+    "slack": "Slack",
+    "reddit": "Reddit",
+    "github": "GitHub",
+    "juejin": "掘金",
+    "helpCenter": "帮助中心",
+    "version": {
+      "wpEditor": "wp-editor",
+      "warpEngine": "wp-motor",
+      "warpParse": "warp-parse"
+    }
+  },
+  "modal": {
+    "wechat": {
+      "title": "加入 WarpPase 官方支持交流群",
+      "scanTip": "扫描二维码加入微信群"
+    },
+    "github": {
+      "title": "支持我们的项目",
+      "thanks": "感谢您使用",
+      "description": "如果您觉得我们的项目对您有帮助，请考虑在 GitHub 上给我们一个 Star ⭐️",
+      "support": "您的支持是我们持续改进的动力！",
+      "later": "稍后再说",
+      "goToGitHub": "前往 GitHub 点赞"
+    }
+  },
+  "common": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "clear": "清空",
+    "loading": "加载中...",
+    "noData": "暂无数据"
+  },
+  "codeEditor": {
+    "quickCopy": "复制",
+    "quickPaste": "粘贴"
+  },
+  "multipleInstances": {
+    "addInstance": "添加实例",
+    "deleteInstance": "删除实例",
+    "renameInstance": "重命名实例",
+    "confirmDelete": "确定要删除这个实例吗？",
+    "deleteWarning": "删除后将无法恢复该实例的所有数据",
+    "maxInstancesReached": "已达到最大实例数量（10个）",
+    "defaultName": "实例 {{number}}",
+    "type": {
+      "log": "日志",
+      "wpl": "WPL",
+      "oml": "OML"
+    },
+    "storageError": "保存数据失败，请检查浏览器存储空间",
+    "dataCorrupted": "数据已损坏，已创建新的默认实例"
+  },
+  "simulateDebug": {
+    "tabs": {
+      "parse": "解析",
+      "convert": "转换"
+    },
+    "workspace": {
+      "title": "工作区",
+      "loadSuccess": "已加载工作区内容",
+      "loadSuccessWithResults": "已加载工作区内容和解析结果",
+      "autoSaved": "工作区内容已自动保存",
+      "autoSavedWithResults": "工作区内容和解析结果已自动保存"
+    },
+    "examples": {
+      "title": "规则示例库",
+      "desc": "点击示例，自动填充日志与规则",
+      "loading": "示例加载中...",
+      "noData": "暂无示例数据",
+      "noAvailable": "暂无可用示例，已展示默认示例",
+      "fetchError": "获取示例失败",
+      "unnamed": "未命名示例"
+    },
+    "logData": {
+      "title": "日志数据",
+      "base64Decode": "base64解码",
+      "clearAll": "一键清空",
+      "base64Error": "Base64解码失败"
+    },
+    "parseRule": {
+      "title": "解析规则",
+      "format": "格式化",
+      "parse": "解析",
+      "parsing": "解析中...",
+      "formatError": "格式化WPL代码失败"
+    },
+    "parseResult": {
+      "title": "解析结果",
+      "tableMode": "表格模式",
+      "jsonMode": "JSON 模式",
+      "showEmpty": "显示空值",
+      "clickToParse": "点击\"解析\"按钮查看结果",
+      "willShowHere": "解析结果将显示在这里",
+      "parseFailed": "解析失败",
+      "errorCode": "错误码",
+      "parseError": "执行解析失败，请稍后重试"
+    },
+    "omlInput": {
+      "title": "OML 输入",
+      "format": "格式化",
+      "convert": "转换",
+      "converting": "转换中...",
+      "clear": "清空",
+      "formatError": "格式化OML代码失败",
+      "fillOmlWarning": "请先填写 OML 转换规则"
+    },
+    "convertResult": {
+      "title": "转换结果",
+      "willShowHere": "转换结果将显示在这里",
+      "convertFailed": "转换失败",
+      "convertError": "执行转换失败，请稍后重试"
+    },
+    "table": {
+      "no": "no",
+      "meta": "meta",
+      "name": "name",
+      "value": "value"
+    }
+  }
+}
