@@ -3065,6 +3065,7 @@ checksum = "a5e44f723f1133c9deac646763579fdb3ac745e418f2a7af9cd0c431da1f20b9"
 dependencies = [
  "num-integer",
  "num-traits",
+ "serde",
 ]
 
 [[package]]
@@ -3370,6 +3371,30 @@ dependencies = [
 ]
 
 [[package]]
+name = "orion-error"
+version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d6fb344e4055f4f9507d475314c22e085ee3e6cc68643d48e3657f76abf88d01"
+dependencies = [
+ "log",
+ "orion-error-derive",
+ "serde",
+ "smol_str",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "orion-error-derive"
+version = "0.8.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7a191ed7c746d0bf64a6400b3e37b4c4bdd7a2ad82d260693424dd92a5d4d3eb"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.117",
+]
+
+[[package]]
 name = "orion-sec"
 version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3383,7 +3408,7 @@ dependencies = [
  "indexmap",
  "log",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "serde",
@@ -3406,7 +3431,7 @@ dependencies = [
  "getset",
  "indexmap",
  "log",
- "orion-error",
+ "orion-error 0.6.3",
  "os_info",
  "serde",
  "serde_derive",
@@ -3427,7 +3452,7 @@ dependencies = [
  "derive-getters",
  "derive_more 2.1.1",
  "log",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "serde",
  "serde_derive",
@@ -6376,7 +6401,7 @@ checksum = "3f91eca86bceecc5704ed916f6e2d42e46070688908564449392d325c409c244"
 dependencies = [
  "arrow",
  "chrono",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6388,7 +6413,7 @@ dependencies = [
  "chrono",
  "comfy-table",
  "glob",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "serde",
@@ -6420,8 +6445,8 @@ dependencies = [
  "orion-variate",
  "orion_conf",
  "serde",
- "wp-connector-api",
- "wp-model-core",
+ "wp-connector-api 0.8.2",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6439,7 +6464,7 @@ dependencies = [
  "glob",
  "log",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "orion_exp",
@@ -6453,15 +6478,15 @@ dependencies = [
  "winnow 1.0.3",
  "wp-condition",
  "wp-conf-base",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-data-utils",
  "wp-error",
  "wp-knowledge",
  "wp-lang",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
  "wp-primitives",
- "wp-specs",
+ "wp-specs 0.8.1",
 ]
 
 [[package]]
@@ -6475,7 +6500,7 @@ dependencies = [
  "async-trait",
  "derive_more 2.1.1",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "serde",
  "serde_derive",
  "serde_json",
@@ -6483,7 +6508,27 @@ dependencies = [
  "smol_str",
  "thiserror 2.0.18",
  "toml 1.1.2+spec-1.1.0",
- "wp-model-core",
+ "wp-model-core 0.8.9",
+]
+
+[[package]]
+name = "wp-connector-api"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a94ae81dc317e2579d79021c6b3d26449c2aba54c93356cb02b05de35535758e"
+dependencies = [
+ "async-broadcast",
+ "async-trait",
+ "derive_more 2.1.1",
+ "orion-error 0.8.1",
+ "serde",
+ "serde_derive",
+ "serde_json",
+ "smallvec",
+ "smol_str",
+ "toml 1.1.2+spec-1.1.0",
+ "wp-model-core 0.9.0",
+ "wp-source-types",
 ]
 
 [[package]]
@@ -6505,7 +6550,7 @@ dependencies = [
  "log",
  "memchr",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "orion_conf",
  "serde_json",
  "socket2 0.6.4",
@@ -6514,10 +6559,10 @@ dependencies = [
  "toml 1.1.2+spec-1.1.0",
  "wp-arrow",
  "wp-conf-base",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-data-fmt",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6538,7 +6583,7 @@ dependencies = [
  "serde",
  "serde_json",
  "thiserror 2.0.18",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6550,13 +6595,13 @@ dependencies = [
  "chrono",
  "derive_builder",
  "lru",
- "orion-error",
+ "orion-error 0.6.3",
  "orion_exp",
  "serde",
  "serde_derive",
  "serde_json",
  "smol_str",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6574,7 +6619,7 @@ dependencies = [
  "config",
  "futures-util",
  "mime_guess",
- "orion-error",
+ "orion-error 0.6.3",
  "regex",
  "rust-embed",
  "sea-orm",
@@ -6594,7 +6639,7 @@ dependencies = [
  "tree-sitter-wpl",
  "wp-conf-base",
  "wp-config",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-data-fmt",
  "wp-data-utils",
  "wp-editor-migrations",
@@ -6603,10 +6648,10 @@ dependencies = [
  "wp-knowledge",
  "wp-lang",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
  "wp-oml",
  "wp-proj",
- "wp-specs",
+ "wp-specs 0.11.0",
  "zip",
  "zip-extract",
 ]
@@ -6655,7 +6700,7 @@ dependencies = [
  "memchr",
  "mockall",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-sec",
  "orion-variate",
  "orion_conf",
@@ -6684,7 +6729,7 @@ dependencies = [
  "wp-cli-core",
  "wp-conf-base",
  "wp-config",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-core-connectors",
  "wp-ctrl-api",
  "wp-data-fmt",
@@ -6694,11 +6739,11 @@ dependencies = [
  "wp-knowledge",
  "wp-lang",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
  "wp-oml",
  "wp-parse-api",
  "wp-primitives",
- "wp-specs",
+ "wp-specs 0.8.1",
  "wp-stats",
 ]
 
@@ -6707,7 +6752,7 @@ name = "wp-enrich-api"
 version = "0.1.0"
 source = "git+https://github.com/wp-labs/wp-advanced-api?tag=v0.1.0#9ed1d5c9f7c5fde300e6d9b6306bf0607095181b"
 dependencies = [
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6717,14 +6762,14 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "96619c8b1bf018e7cca7e492e594996ff2fcb0be3b18e6a78b6b51dff7259230"
 dependencies = [
  "derive_more 2.1.1",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-sec",
  "orion_conf",
  "serde",
  "serde_json",
  "thiserror 2.0.18",
  "unicode-segmentation",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-log",
 ]
 
@@ -6743,7 +6788,7 @@ dependencies = [
  "lazy_static",
  "log",
  "lru",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "r2d2",
@@ -6755,7 +6800,7 @@ dependencies = [
  "tokio",
  "wp-error",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6778,7 +6823,7 @@ dependencies = [
  "log",
  "mailchecker",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "phone",
  "rand 0.10.1",
  "regex",
@@ -6792,14 +6837,14 @@ dependencies = [
  "url",
  "wildmatch",
  "winnow 1.0.3",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-data-fmt",
  "wp-error",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
  "wp-parse-api",
  "wp-primitives",
- "wp-specs",
+ "wp-specs 0.8.1",
 ]
 
 [[package]]
@@ -6814,7 +6859,7 @@ dependencies = [
  "getset",
  "log",
  "log4rs",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "serde",
@@ -6833,6 +6878,21 @@ checksum = "5f83b80e35ad6c94ef72fea7f4f59e4cf3271f2946539d95b755aeea3446c589"
 dependencies = [
  "bytes",
  "chrono",
+ "serde",
+ "serde_derive",
+ "smol_str",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "wp-model-core"
+version = "0.9.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "33dfbf7eff94eb2db465f98b19b2da8789909c1272f3f7f84761bd3be7ca21f3"
+dependencies = [
+ "bytes",
+ "chrono",
+ "num-bigint",
  "serde",
  "serde_derive",
  "smol_str",
@@ -6863,7 +6923,7 @@ dependencies = [
  "log",
  "md5",
  "once_cell",
- "orion-error",
+ "orion-error 0.6.3",
  "orion_conf",
  "orion_exp",
  "parse-display",
@@ -6889,9 +6949,9 @@ dependencies = [
  "wp-knowledge",
  "wp-lang",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
  "wp-primitives",
- "wp-specs",
+ "wp-specs 0.8.1",
 ]
 
 [[package]]
@@ -6902,11 +6962,11 @@ checksum = "9108cdcb3f90e5b4f986ec7a1403f85e967916a21e660089b12690e5ecf72c32"
 dependencies = [
  "bytes",
  "derive_more 2.1.1",
- "orion-error",
+ "orion-error 0.6.3",
  "serde",
  "serde_derive",
  "thiserror 2.0.18",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
@@ -6926,7 +6986,7 @@ dependencies = [
  "anyhow",
  "comfy-table",
  "glob",
- "orion-error",
+ "orion-error 0.6.3",
  "orion-variate",
  "orion_conf",
  "serde",
@@ -6935,7 +6995,7 @@ dependencies = [
  "wildmatch",
  "wp-cli-core",
  "wp-config",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
  "wp-core-connectors",
  "wp-data-utils",
  "wp-engine",
@@ -6947,6 +7007,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "wp-source-types"
+version = "0.2.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ef24e9ee86b676f26d5c91c3cd384b0dcd1ce5b9291e0333af7859d3017b5946"
+dependencies = [
+ "serde",
+ "smallvec",
+ "smol_str",
+ "wp-model-core 0.9.0",
+]
+
+[[package]]
 name = "wp-specs"
 version = "0.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6954,7 +7026,18 @@ checksum = "efaa11920f7fd004e99ecaedab1d87261dadfb24129bccb4385885d0ff4c209b"
 dependencies = [
  "serde",
  "wildmatch",
- "wp-connector-api",
+ "wp-connector-api 0.8.2",
+]
+
+[[package]]
+name = "wp-specs"
+version = "0.11.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6e22b1e6c7b99a99fbf4d600d5ed5d82765bb0817e63b9a0e2330eb3afb825f7"
+dependencies = [
+ "serde",
+ "wildmatch",
+ "wp-connector-api 0.12.0",
 ]
 
 [[package]]
@@ -6982,7 +7065,7 @@ dependencies = [
  "toml 1.1.2+spec-1.1.0",
  "wildmatch",
  "wp-log",
- "wp-model-core",
+ "wp-model-core 0.8.9",
 ]
 
 [[package]]
